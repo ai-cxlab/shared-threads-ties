@@ -1,0 +1,5 @@
+{"title": "Code and aggregate results for: Shared threads mark ties more than they make them",
+ "upload_type": "software", "access_right": "open", "license": "MIT", "version": "1.0.0",
+ "creators": [{"name": "Lee, Hanjin", "affiliation": "Handong Global University", "orcid": "0000-0002-4068-1336"}],
+ "description": "<p>Analysis code, protocol and aggregate results for a study of tie formation in three public Zulip chat archives (Lean, Rust, Bytecode Alliance). The chat archives themselves are not redistributed; the code retrieves them from the communities' repositories at fixed commits.</p>",
+ "keywords": ["tie formation", "online communities", "group chat", "social networks", "digital traces"]}
